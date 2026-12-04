@@ -1,4 +1,4 @@
-FROM nikolaik/python-nodejs:python3.12-nodejs24
+FROM nikolaik/python-nodejs:python3.12-nodejs26
 
 WORKDIR /root
 
